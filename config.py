@@ -1,0 +1,2 @@
+# config.py
+BOT_TOKEN = "8739936540:AAEQH2i0RygWQkrOr-SSHkezdWJsL5bk6x4"
